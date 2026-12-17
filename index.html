@@ -19,7 +19,7 @@
     .navlinks{display:flex;gap:22px;align-items:center}
     .navlinks a{color:white;font-size:.94rem}
     .btn{display:inline-block;background:var(--gold);color:#17243a;font-weight:800;padding:12px 19px;border-radius:8px}
-    .hero{background:linear-gradient(110deg,#071d40ee,#0d3974bb),url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1800&q=85') center/cover;color:white;padding:100px 0 90px}
+    .hero{background:linear-gradient(110deg,rgba(5,20,45,.60),rgba(9,45,90,.16)),url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2000&q=90') center 55%/cover no-repeat;color:white;padding:100px 0 90px}
     .hero h1{font-size:clamp(2.2rem,5vw,4rem);line-height:1.08;max-width:760px;margin:0 0 18px}
     .hero p{font-size:1.12rem;max-width:650px;color:#e5edf8;margin:0 0 28px}
     .eyebrow{color:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:.82rem}
@@ -73,7 +73,7 @@
     .btn{border-radius:999px;padding:13px 22px;box-shadow:0 8px 20px #f5bd3d30;transition:transform .2s,box-shadow .2s}
     .btn:hover{transform:translateY(-2px);box-shadow:0 12px 24px #f5bd3d45}
     .hero{position:relative;isolation:isolate;min-height:510px;display:flex;align-items:center;background-position:center 58%;padding:112px 0}
-    .hero:after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,#06162feF 0%,#09264bd9 52%,#09264b35 100%)}
+    .hero:after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,rgba(4,18,42,.84) 0%,rgba(5,31,66,.56) 48%,rgba(5,31,66,.12) 100%)}
     .hero .wrap{position:relative}
     .eyebrow{display:inline-block;background:#f5bd3d1c;border:1px solid #f5bd3d65;padding:7px 13px;border-radius:99px;margin-bottom:17px}
     .hero h1{letter-spacing:-1.7px;text-shadow:0 3px 22px #0003}
@@ -87,6 +87,8 @@
     .card{border-radius:18px;padding:27px;position:relative;overflow:hidden}
     .card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--gold)}
     .price{font-size:2rem;letter-spacing:-.8px}
+    .package-book{display:block;text-align:center;background:#00a846;color:#fff;font-weight:800;padding:14px 18px;border-radius:999px;margin-top:24px;transition:background .2s,transform .2s}
+    .package-book:hover{background:#008f3b;transform:translateY(-2px)}
     .checks{gap:20px}
     .check{border-radius:16px;padding:25px}
     .check .symbol{display:grid;place-items:center;width:48px;height:48px;background:#edf4fc;border-radius:14px}
@@ -105,11 +107,11 @@
       .navlinks{justify-content:flex-start;gap:10px 16px}
       .navlinks .btn{width:100%;text-align:center;margin-top:4px}
       .hero{min-height:470px;padding:78px 0;background-position:60% center}
-      .hero:after{background:linear-gradient(90deg,#06162ff5 0%,#09264be8 75%,#09264b99 100%)}
+      .hero:after{background:linear-gradient(90deg,rgba(4,18,42,.78) 0%,rgba(5,31,66,.48) 65%,rgba(5,31,66,.20) 100%)}
       .hero h1{font-size:2.5rem}
       section{padding:60px 0}
       .card{padding:23px}
-      .float{right:12px;bottom:12px}
+      .float{right:12px;bottom:12px;padding:13px 17px;font-size:.92rem}
     }
 
   </style>
@@ -149,10 +151,10 @@
           <p>Choose the inspection package that suits your vehicle.</p>
         </div>
         <div class="cards">
-          <article class="card"><h3>New Car PDI</h3><div class="price">₹2,500</div><p>Pre-delivery checks before you take delivery of your new car.</p></article>
-          <article class="card"><h3>New SUV PDI</h3><div class="price">₹3,000</div><p>Detailed pre-delivery checks for your new SUV.</p></article>
-          <article class="card"><h3>Premium Car PDI</h3><div class="price">₹3,500</div><p>Careful PDI checks for premium-segment vehicles.</p></article>
-          <article class="card"><h3>Second Hand Car PDI</h3><div class="price">₹2,000</div><p>Condition checks to help you make a more informed purchase.</p></article>
+          <article class="card"><h3>New Car PDI</h3><div class="price">₹2,500</div><p>Pre-delivery checks before you take delivery of your new car.</p><a class="package-book" href="https://api.whatsapp.com/send?phone=919056643612&amp;text=Hello%20Auto%20Check%20360%2C%20I%20want%20to%20book%20the%20New%20Car%20PDI%20package%20(%E2%82%B92500)." target="_blank" rel="noopener">Book This Package</a></article>
+          <article class="card"><h3>New SUV PDI</h3><div class="price">₹3,000</div><p>Detailed pre-delivery checks for your new SUV.</p><a class="package-book" href="https://api.whatsapp.com/send?phone=919056643612&amp;text=Hello%20Auto%20Check%20360%2C%20I%20want%20to%20book%20the%20New%20SUV%20PDI%20package%20(%E2%82%B93000)." target="_blank" rel="noopener">Book This Package</a></article>
+          <article class="card"><h3>Premium Car PDI</h3><div class="price">₹3,500</div><p>Careful PDI checks for premium-segment vehicles.</p><a class="package-book" href="https://api.whatsapp.com/send?phone=919056643612&amp;text=Hello%20Auto%20Check%20360%2C%20I%20want%20to%20book%20the%20Premium%20Car%20PDI%20package%20(%E2%82%B93500)." target="_blank" rel="noopener">Book This Package</a></article>
+          <article class="card"><h3>Second Hand Car PDI</h3><div class="price">₹2,000</div><p>Condition checks to help you make a more informed purchase.</p><a class="package-book" href="https://api.whatsapp.com/send?phone=919056643612&amp;text=Hello%20Auto%20Check%20360%2C%20I%20want%20to%20book%20the%20Second%20Hand%20Car%20PDI%20package%20(%E2%82%B92000)." target="_blank" rel="noopener">Book This Package</a></article>
         </div>
       </div>
     </section>
@@ -273,6 +275,6 @@
   </main>
 
   <footer>© 2026 Auto Check 360. All rights reserved.</footer>
-  <a class="float" href="https://api.whatsapp.com/send?phone=919056643612&text=Hello%20Auto%20Check%20360%2C%20I%20want%20to%20book%20a%20PDI%20appointment." aria-label="Chat on WhatsApp">WhatsApp</a>
+  <a class="float" href="https://api.whatsapp.com/send?phone=919056643612&text=Hello%20Auto%20Check%20360%2C%20I%20want%20to%20contact%20the%20PDI%20Desk." aria-label="Chat with Auto Check 360 PDI Desk on WhatsApp">💬 WhatsApp PDI Desk</a>
 </body>
 </html>
