@@ -47,6 +47,19 @@
     .float{position:fixed;right:18px;bottom:18px;background:#20bd5a;color:white;padding:13px 18px;border-radius:40px;font-weight:800;box-shadow:0 6px 20px #0003;z-index:20}
     @media(max-width:850px){.cards{grid-template-columns:repeat(2,1fr)}.checks{grid-template-columns:repeat(2,1fr)}.navlinks{gap:12px}}
     @media(max-width:600px){.nav{padding:13px 0;align-items:flex-start;flex-direction:column}.navlinks{width:100%;justify-content:space-between;flex-wrap:wrap}.navlinks a{font-size:.84rem}.hero{padding:75px 0}.cards,.checks{grid-template-columns:1fr}.hero h1{font-size:2.45rem}section{padding:52px 0}}
+  
+    .inspection-layout{display:grid;grid-template-columns:1.05fr 1fr;gap:28px;align-items:center}
+    .car-visual{background:linear-gradient(145deg,#edf4fc,#fff);border:1px solid #dce6f2;border-radius:18px;padding:22px;min-width:0}
+    .car-visual svg{display:block;width:100%;height:auto}
+    .car-caption{font-size:.85rem;color:var(--muted);text-align:center}
+    .checkpoint-list{display:grid;gap:12px}
+    .checkpoint-list>div{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid #e7edf5;border-radius:12px;padding:15px}
+    .checkpoint-list>div>span{flex:0 0 36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#fff1c9;color:#7b5600;font-weight:800}
+    .checkpoint-list h3{margin:0 0 3px;color:var(--navy);font-size:1rem}
+    .checkpoint-list p{margin:0;color:var(--muted);font-size:.9rem}
+    .checkpoint-note{text-align:center;color:var(--muted);font-size:.85rem;margin:22px 0 0}
+    @media(max-width:760px){.inspection-layout{grid-template-columns:1fr}}
+
   </style>
 </head>
 <body>
@@ -55,7 +68,8 @@
       <a class="brand" href="#">AUTO CHECK <span>360</span></a>
       <nav class="navlinks" aria-label="Main navigation">
         <a href="#services">PDI Services</a>
-        <a href="#checks">What We Check</a>
+        <a href="#200-checkpoints">200+ Checkpoints</a>
+        <a href="#checks">What We Check</a>\n        <a href="#brands">Brands</a>
         <a href="#areas">Service Areas</a>
         <a class="btn" href="https://wa.me/9190566643612?text=Hello%20Auto%20Check%20360%2C%20I%20want%20to%20book%20a%20PDI%20appointment.">Book on WhatsApp</a>
       </nav>
@@ -87,6 +101,43 @@
       </div>
     </section>
 
+
+    <section id="200-checkpoints">
+      <div class="wrap">
+        <div class="section-title">
+          <h2>200+ Quality Checkpoints</h2>
+          <p>A detailed PDI covering key areas of your car, from paint and bodywork to engine and mechanical components.</p>
+        </div>
+        <div class="inspection-layout">
+          <div class="car-visual">
+            <svg viewBox="0 0 620 300" role="img" aria-label="Illustration of a car with PDI checkpoint areas marked" xmlns="http://www.w3.org/2000/svg">
+              <path d="M102 190 L126 137 Q137 119 170 113 L224 65 Q239 52 264 52 L400 52 Q427 52 447 76 L494 132 Q522 139 536 165 L548 190 L548 220 L72 220 L72 198 Q72 190 102 190Z" fill="#dce9f8" stroke="#1456a0" stroke-width="7" stroke-linejoin="round"/>
+              <path d="M237 69 L184 116 L292 116 L292 69Z" fill="#8bb8e6" stroke="#1456a0" stroke-width="5"/>
+              <path d="M307 69 L307 116 L473 116 L432 76 Q422 69 402 69Z" fill="#8bb8e6" stroke="#1456a0" stroke-width="5"/>
+              <path d="M302 123 L302 190 M481 128 L500 190" stroke="#1456a0" stroke-width="4"/>
+              <path d="M87 174 L140 174 M499 164 L533 174" stroke="#f4bd35" stroke-width="10" stroke-linecap="round"/>
+              <circle cx="167" cy="218" r="39" fill="#17243a"/><circle cx="167" cy="218" r="19" fill="#cbd5e1" stroke="#64748b" stroke-width="5"/>
+              <circle cx="455" cy="218" r="39" fill="#17243a"/><circle cx="455" cy="218" r="19" fill="#cbd5e1" stroke="#64748b" stroke-width="5"/>
+              <g fill="#f4bd35" stroke="#fff" stroke-width="4">
+                <circle cx="122" cy="145" r="12"/><circle cx="340" cy="55" r="12"/>
+                <circle cx="515" cy="171" r="12"/><circle cx="310" cy="176" r="12"/>
+                <circle cx="265" cy="225" r="12"/>
+              </g>
+            </svg>
+            <div class="car-caption">Illustrative vehicle diagram — key PDI areas</div>
+          </div>
+          <div class="checkpoint-list">
+            <div><span>01</span><section><h3>Paint & Body</h3><p>Paint finish, scratches, dents, panel gaps and signs of repainting.</p></section></div>
+            <div><span>02</span><section><h3>Exterior</h3><p>Lights, glass, mirrors, wipers, tyres, wheels and visible body fittings.</p></section></div>
+            <div><span>03</span><section><h3>Interior</h3><p>Seats, dashboard, upholstery, buttons, infotainment and cabin features.</p></section></div>
+            <div><span>04</span><section><h3>Engine & Fluids</h3><p>Engine-bay visual condition, fluid levels and visible signs of leaks.</p></section></div>
+            <div><span>05</span><section><h3>Mechanical Parts</h3><p>Accessible suspension, brakes, steering and other basic mechanical checks.</p></section></div>
+          </div>
+        </div>
+        <p class="checkpoint-note">Our PDI process is designed around 200+ checkpoints. Actual checks may vary by vehicle model, variant and component accessibility.</p>
+      </div>
+    </section>
+
     <section id="checks">
       <div class="wrap">
         <div class="section-title">
@@ -104,7 +155,21 @@
       </div>
     </section>
 
-    <section class="area" id="areas">
+
+    <section id="brands">
+      <div class="wrap">
+        <div class="section-title">
+          <h2>PDI Available for All Major Car Brands</h2>
+          <p>We provide PDI services for popular Indian and selected premium car brands.</p>
+        </div>
+        <div class="area-list">
+          <span>Audi</span><span>Mercedes-Benz</span><span>BMW</span>
+          <span>Maruti Suzuki</span><span>NEXA</span><span>Hyundai</span>
+          <span>Honda</span><span>Mahindra</span><span>MG</span><span>Tata Motors</span>
+        </div>
+      </div>
+    </section>
+\n    <section class="area" id="areas">
       <div class="wrap">
         <div class="section-title">
           <h2>Our Service Locations</h2>
