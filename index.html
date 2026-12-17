@@ -60,6 +60,58 @@
     .checkpoint-note{text-align:center;color:var(--muted);font-size:.85rem;margin:22px 0 0}
     @media(max-width:760px){.inspection-layout{grid-template-columns:1fr}}
 
+  
+    /* Professional visual refresh */
+    :root{--navy:#071a35;--blue:#1764ad;--gold:#f5bd3d;--paper:#f5f8fc;--muted:#64748b}
+    body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:#f6f8fc;color:#15243a}
+    header{background:rgba(5,22,47,.97);backdrop-filter:blur(12px);border-bottom:1px solid #ffffff18}
+    .nav{min-height:82px}
+    .brand{font-size:1.48rem;letter-spacing:.7px}
+    .brand:before{content:"✓";display:inline-grid;place-items:center;width:31px;height:31px;margin-right:9px;border-radius:9px;background:var(--gold);color:#071a35;font-size:1rem}
+    .navlinks a:not(.btn){opacity:.9;transition:opacity .2s}
+    .navlinks a:not(.btn):hover{opacity:1;color:var(--gold)}
+    .btn{border-radius:999px;padding:13px 22px;box-shadow:0 8px 20px #f5bd3d30;transition:transform .2s,box-shadow .2s}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 12px 24px #f5bd3d45}
+    .hero{position:relative;isolation:isolate;min-height:510px;display:flex;align-items:center;background-position:center 58%;padding:112px 0}
+    .hero:after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,#06162feF 0%,#09264bd9 52%,#09264b35 100%)}
+    .hero .wrap{position:relative}
+    .eyebrow{display:inline-block;background:#f5bd3d1c;border:1px solid #f5bd3d65;padding:7px 13px;border-radius:99px;margin-bottom:17px}
+    .hero h1{letter-spacing:-1.7px;text-shadow:0 3px 22px #0003}
+    .hero p{font-size:1.17rem;line-height:1.8}
+    section{padding:82px 0}
+    .section-title{margin-bottom:42px}
+    .section-title h2{font-size:clamp(1.8rem,3vw,2.45rem);letter-spacing:-.7px}
+    .section-title h2:after{content:"";display:block;width:54px;height:4px;border-radius:4px;background:var(--gold);margin:13px auto 0}
+    .card,.check,.checkpoint-list>div{border:1px solid #e6edf5;box-shadow:0 12px 32px #10284a0b;transition:transform .22s,box-shadow .22s}
+    .card:hover,.check:hover,.checkpoint-list>div:hover{transform:translateY(-4px);box-shadow:0 18px 38px #10284a14}
+    .card{border-radius:18px;padding:27px;position:relative;overflow:hidden}
+    .card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--gold)}
+    .price{font-size:2rem;letter-spacing:-.8px}
+    .checks{gap:20px}
+    .check{border-radius:16px;padding:25px}
+    .check .symbol{display:grid;place-items:center;width:48px;height:48px;background:#edf4fc;border-radius:14px}
+    .car-visual{border-radius:20px;box-shadow:0 16px 40px #10284a10}
+    .checkpoint-list>div{border-radius:14px}
+    .area{background:linear-gradient(135deg,#eaf1fa,#f7faff)}
+    .area-list span{border:1px solid #e2eaf4;box-shadow:0 6px 16px #10284a08;padding:11px 20px}
+    .contact{background:radial-gradient(circle at 50% 0%,#174b82 0,#071a35 60%);padding:82px 0}
+    .contact h2{font-size:clamp(2rem,4vw,2.7rem)}
+    .contact strong{font-size:1.45rem;letter-spacing:1px}
+    footer{padding:25px 15px}
+    .float{border-radius:999px;padding:15px 21px;box-shadow:0 10px 28px #0003}
+    @media(max-width:850px){.nav{align-items:center}.navlinks{gap:12px}.navlinks a{font-size:.85rem}}
+    @media(max-width:600px){
+      .nav{align-items:flex-start;gap:12px;padding:14px 0}
+      .navlinks{justify-content:flex-start;gap:10px 16px}
+      .navlinks .btn{width:100%;text-align:center;margin-top:4px}
+      .hero{min-height:470px;padding:78px 0;background-position:60% center}
+      .hero:after{background:linear-gradient(90deg,#06162ff5 0%,#09264be8 75%,#09264b99 100%)}
+      .hero h1{font-size:2.5rem}
+      section{padding:60px 0}
+      .card{padding:23px}
+      .float{right:12px;bottom:12px}
+    }
+
   </style>
 </head>
 <body>
@@ -69,9 +121,10 @@
       <nav class="navlinks" aria-label="Main navigation">
         <a href="#services">PDI Services</a>
         <a href="#200-checkpoints">200+ Checkpoints</a>
-        <a href="#checks">What We Check</a>\n        <a href="#brands">Brands</a>
+        <a href="#checks">What We Check</a>
+        <a href="#brands">Brands</a>
         <a href="#areas">Service Areas</a>
-        <a class="btn" href="https://wa.me/9190566643612?text=Hello%20Auto%20Check%20360%2C%20I%20want%20to%20book%20a%20PDI%20appointment.">Book on WhatsApp</a>
+        <a class="btn" href="https://wa.me/919056643612?text=Hello%20Auto%20Check%20360%2C%20I%20want%20to%20book%20a%20PDI%20appointment.">Book on WhatsApp</a>
       </nav>
     </div>
   </header>
@@ -82,7 +135,10 @@
         <div class="eyebrow">Professional Car PDI Services</div>
         <h1>Drive with Confidence.<br>Choose Auto Check 360.</h1>
         <p>Professional pre-delivery inspection for new cars, SUVs, premium cars and second-hand cars in Chandigarh, Panchkula and Mohali.</p>
-        <a class="btn" href="https://wa.me/9190566643612?text=Hello%20Auto%20Check%20360%2C%20please%20help%20me%20book%20a%20PDI%20appointment.">Book Your PDI Appointment</a>
+        <a class="btn" href="https://wa.me/919056643612?text=Hello%20Auto%20Check%20360%2C%20please%20help%20me%20book%20a%20PDI%20appointment.">Book Your PDI Appointment</a>
+        <div class="hero-points" style="display:flex;gap:20px;flex-wrap:wrap;margin-top:28px;color:#f4f7fb;font-weight:700;font-size:.94rem">
+          <span>✓ 200+ Checkpoints</span><span>✓ Multiple Car Brands</span><span>✓ Chandigarh Tricity</span>
+        </div>
       </div>
     </section>
 
@@ -194,7 +250,8 @@
         </div>
       </div>
     </section>
-\n    <section class="area" id="areas">
+
+    <section class="area" id="areas">
       <div class="wrap">
         <div class="section-title">
           <h2>Our Service Locations</h2>
@@ -208,14 +265,14 @@
       <div class="wrap">
         <h2>Book Your Appointment</h2>
         <p>Call or WhatsApp us on the same number.</p>
-        <p><strong>90566 643612</strong></p>
-        <a class="btn" href="https://wa.me/9190566643612?text=Hello%20Auto%20Check%20360%2C%20I%20want%20to%20book%20a%20PDI%20appointment.">WhatsApp Appointment</a>
-        <p style="margin-top:18px"><a style="color:white" href="tel:+9190566643612">Call Now: 90566 643612</a></p>
+        <p><strong>90566 43612</strong></p>
+        <a class="btn" href="https://wa.me/919056643612?text=Hello%20Auto%20Check%20360%2C%20I%20want%20to%20book%20a%20PDI%20appointment.">WhatsApp Appointment</a>
+        <p style="margin-top:18px"><a style="color:white" href="tel:+919056643612">Call Now: 90566 43612</a></p>
       </div>
     </section>
   </main>
 
   <footer>© 2026 Auto Check 360. All rights reserved.</footer>
-  <a class="float" href="https://wa.me/9190566643612?text=Hello%20Auto%20Check%20360%2C%20I%20want%20to%20book%20a%20PDI%20appointment." aria-label="Chat on WhatsApp">WhatsApp</a>
+  <a class="float" href="https://wa.me/919056643612?text=Hello%20Auto%20Check%20360%2C%20I%20want%20to%20book%20a%20PDI%20appointment." aria-label="Chat on WhatsApp">WhatsApp</a>
 </body>
 </html>
