@@ -50,7 +50,7 @@
   
     .inspection-layout{display:grid;grid-template-columns:1.05fr 1fr;gap:28px;align-items:center}
     .car-visual{background:linear-gradient(145deg,#edf4fc,#fff);border:1px solid #dce6f2;border-radius:18px;padding:22px;min-width:0}
-    .car-visual svg{display:block;width:100%;height:auto}
+    .car-visual svg{display:block;width:100%;height:auto;overflow:visible}
     .car-caption{font-size:.85rem;color:var(--muted);text-align:center}
     .checkpoint-list{display:grid;gap:12px}
     .checkpoint-list>div{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid #e7edf5;border-radius:12px;padding:15px}
@@ -110,20 +110,45 @@
         </div>
         <div class="inspection-layout">
           <div class="car-visual">
-            <svg viewBox="0 0 620 300" role="img" aria-label="Illustration of a car with PDI checkpoint areas marked" xmlns="http://www.w3.org/2000/svg">
-              <path d="M102 190 L126 137 Q137 119 170 113 L224 65 Q239 52 264 52 L400 52 Q427 52 447 76 L494 132 Q522 139 536 165 L548 190 L548 220 L72 220 L72 198 Q72 190 102 190Z" fill="#dce9f8" stroke="#1456a0" stroke-width="7" stroke-linejoin="round"/>
-              <path d="M237 69 L184 116 L292 116 L292 69Z" fill="#8bb8e6" stroke="#1456a0" stroke-width="5"/>
-              <path d="M307 69 L307 116 L473 116 L432 76 Q422 69 402 69Z" fill="#8bb8e6" stroke="#1456a0" stroke-width="5"/>
-              <path d="M302 123 L302 190 M481 128 L500 190" stroke="#1456a0" stroke-width="4"/>
-              <path d="M87 174 L140 174 M499 164 L533 174" stroke="#f4bd35" stroke-width="10" stroke-linecap="round"/>
-              <circle cx="167" cy="218" r="39" fill="#17243a"/><circle cx="167" cy="218" r="19" fill="#cbd5e1" stroke="#64748b" stroke-width="5"/>
-              <circle cx="455" cy="218" r="39" fill="#17243a"/><circle cx="455" cy="218" r="19" fill="#cbd5e1" stroke="#64748b" stroke-width="5"/>
-              <g fill="#f4bd35" stroke="#fff" stroke-width="4">
-                <circle cx="122" cy="145" r="12"/><circle cx="340" cy="55" r="12"/>
-                <circle cx="515" cy="171" r="12"/><circle cx="310" cy="176" r="12"/>
-                <circle cx="265" cy="225" r="12"/>
-              </g>
-            </svg>
+            <svg viewBox="0 0 760 430" role="img" aria-label="Car illustration with PDI inspection points marked on the vehicle" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="carBody" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0" stop-color="#f8fcff"/><stop offset="1" stop-color="#9dbce0"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bdeaff"/><stop offset="1" stop-color="#376b9c"/></linearGradient>
+    <filter id="shadow"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="378" cy="345" rx="285" ry="24" fill="#9db2c9" opacity=".28" filter="url(#shadow)"/>
+  <!-- Car body -->
+  <path d="M105 282 L126 235 Q139 213 184 204 L263 127 Q283 109 323 108 L470 108 Q509 108 537 143 L600 214 Q641 225 660 258 L672 300 L650 326 L91 326 L82 302 Q82 287 105 282Z" fill="url(#carBody)" stroke="#174a80" stroke-width="7" stroke-linejoin="round"/>
+  <!-- Windows -->
+  <path d="M278 132 Q291 119 323 119 L379 119 L379 199 L210 199Z" fill="url(#glass)" stroke="#174a80" stroke-width="5"/>
+  <path d="M395 119 L466 119 Q493 120 513 148 L555 199 L395 199Z" fill="url(#glass)" stroke="#174a80" stroke-width="5"/>
+  <path d="M388 119 L388 202" stroke="#174a80" stroke-width="5"/>
+  <!-- Doors / panels -->
+  <path d="M205 208 L205 298 M390 207 L390 304 M545 208 L565 294" stroke="#47739f" stroke-width="4" fill="none"/>
+  <path d="M240 225 L278 225 M425 225 L464 225" stroke="#47739f" stroke-width="5" stroke-linecap="round"/>
+  <path d="M91 267 L153 267 L166 282 L91 287Z" fill="#f8d76a" stroke="#174a80" stroke-width="3"/>
+  <path d="M607 257 L655 270 L662 288 L615 283Z" fill="#f7f9fc" stroke="#174a80" stroke-width="3"/>
+  <!-- Wheels -->
+  <g><circle cx="210" cy="310" r="54" fill="#172b43"/><circle cx="210" cy="310" r="30" fill="#dce7f2" stroke="#6685a6" stroke-width="8"/><circle cx="210" cy="310" r="9" fill="#6685a6"/></g>
+  <g><circle cx="555" cy="310" r="54" fill="#172b43"/><circle cx="555" cy="310" r="30" fill="#dce7f2" stroke="#6685a6" stroke-width="8"/><circle cx="555" cy="310" r="9" fill="#6685a6"/></g>
+  <!-- Inspection point markers on vehicle -->
+  <g fill="#06c6d4" stroke="#fff" stroke-width="4">
+    <circle cx="150" cy="248" r="12"/><circle cx="330" cy="155" r="12"/>
+    <circle cx="468" cy="244" r="12"/><circle cx="275" cy="280" r="12"/>
+    <circle cx="555" cy="310" r="12"/><circle cx="385" cy="214" r="12"/>
+  </g>
+  <!-- Callout lines and labels -->
+  <g stroke="#08aebb" stroke-width="3" fill="none">
+    <path d="M150 248 L90 190 L24 190"/><path d="M330 155 L330 72 L250 72"/>
+    <path d="M468 244 L590 185 L725 185"/><path d="M275 280 L275 385 L165 385"/>
+    <path d="M555 310 L640 365 L730 365"/><path d="M385 214 L385 28 L510 28"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#09234c">
+    <text x="24" y="178">PAINT</text><text x="250" y="58">ENGINE</text>
+    <text x="615" y="173">EXTERIOR</text><text x="90" y="412">MECHANICAL</text>
+    <text x="645" y="393">TYRES / WHEELS</text><text x="520" y="20">INTERIOR</text>
+  </g>
+</svg>
             <div class="car-caption">Illustrative vehicle diagram — key PDI areas</div>
           </div>
           <div class="checkpoint-list">
